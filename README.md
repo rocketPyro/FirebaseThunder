@@ -7,8 +7,11 @@ before they land, and hold out through the bomber raids for as long as your armo
 
 ## Download and play
 
-Windows 10 or 11. Get it from the [latest release](https://github.com/rocketPyro/FirebaseThunder/releases/latest)
-in one of two ways:
+Get Firebase Thunder from the [latest release](https://github.com/rocketPyro/FirebaseThunder/releases/latest).
+
+### Windows
+
+Windows 10 or 11, in one of two ways:
 
 - **Installer (recommended):** download `FirebaseThunder-2.1-setup.exe`, run it, accept the license and
   play. It installs just for you, with no administrator password, and adds Firebase Thunder to the Start
@@ -19,7 +22,20 @@ in one of two ways:
 The installer isn't signed yet, so Windows may show *"Windows protected your PC"* the first time you run it.
 To go ahead, click **More info**, then **Run anyway**.
 
+### Android
+
+Android 7.0 or later, on a 64-bit phone or tablet (practically every phone from the last six years). The app
+asks for no permissions. It isn't on Google Play yet, so you install the file yourself:
+
+1. On your phone, download `FirebaseThunder-2.1-android.apk` and open it.
+2. If Android asks, allow your browser or file manager to **install unknown apps**.
+3. If **Play Protect** says it doesn't recognise the app, tap **More details**, then **Install anyway**.
+
+It plays full screen in landscape. Uninstall it like any other app.
+
 ## Controls
+
+On Windows:
 
 | Key | Action |
 | --- | --- |
@@ -29,8 +45,18 @@ To go ahead, click **More info**, then **Run anyway**.
 | F11 | Full screen on and off |
 | Esc | Exit |
 
-The window can be resized. The game world is a fixed 1280x720 and is scaled to fit, so it plays the
-same at any size. It looks best at 1920x1080.
+On Android, with the on-screen buttons:
+
+| Button | Action |
+| --- | --- |
+| ◄ / ► (bottom left) | Turn the cannon; hold to keep turning |
+| FIRE (bottom right) | Fire; hold to keep firing |
+| Back | Exit |
+
+You can aim and fire at the same time with two fingers. After a game, tap **Play Again** to restart.
+
+The game world is a fixed 1280x720 and is scaled to fit the window or screen, so it plays the same at any
+size. On Windows the window can be resized; it looks best at 1920x1080.
 
 ## How it plays
 
@@ -67,7 +93,9 @@ is damaged. At 0 armor it blows up and leaves a crater.
 **Scores and ranks.** Total score earns a military rank, from Recruit up to Marshal, with a promotion
 banner when you reach the next one. When the game ends, a score that makes the top 10 lets you enter your
 name. The table, with the date of each score, is saved to `highscores.txt` in your own folder,
-`%APPDATA%\Firebase Thunder`, so it stays even if you uninstall the game.
+`%APPDATA%\Firebase Thunder`, so it stays even if you uninstall the game. On Android, tap the name prompt to
+type your name with the phone's keyboard; the table is kept in the app's own storage, and uninstalling the
+app deletes it.
 
 | Score | Rank | Score | Rank |
 | --- | --- | --- | --- |
@@ -85,6 +113,8 @@ more. Each line has a comment explaining it. Out-of-range values are corrected o
 It sits next to `FirebaseThunder.exe`: in `%LOCALAPPDATA%\Programs\Firebase Thunder` if you used the
 installer, or in your own folder if you used the zip. Delete it (or any line in it) to use the built-in
 defaults. Installing a new version keeps your own `settings.txt`.
+
+On Android the game uses the standard settings; the file is kept inside the app, where it can't be edited.
 
 ## License
 
