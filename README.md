@@ -7,14 +7,17 @@ before they land, and hold out through the bomber raids for as long as your armo
 
 ## Download and play
 
-Windows 10 or 11. Nothing to install.
+Windows 10 or 11. Get it from the [latest release](https://github.com/rocketPyro/FirebaseThunder/releases/latest)
+in one of two ways:
 
-1. Download `FirebaseThunder-2.0.zip` from the [latest release](https://github.com/rocketPyro/FirebaseThunder/releases/latest).
-2. Unzip it into a folder of its own.
-3. Run `FirebaseThunder.exe`.
+- **Installer (recommended):** download `FirebaseThunder-2.1-setup.exe`, run it, accept the license and
+  play. It installs just for you, with no administrator password, and adds Firebase Thunder to the Start
+  menu. Uninstall it from **Settings > Apps**.
+- **Zip:** download `FirebaseThunder-2.1.zip`, unzip it into a folder of its own and run
+  `FirebaseThunder.exe`.
 
-Keep `settings.txt` in the same folder as `FirebaseThunder.exe`. Delete it (or any line in it) to use the
-built-in defaults.
+The installer isn't signed yet, so Windows may show *"Windows protected your PC"* the first time you run it.
+To go ahead, click **More info**, then **Run anyway**.
 
 ## Controls
 
@@ -63,7 +66,8 @@ is damaged. At 0 armor it blows up and leaves a crater.
 
 **Scores and ranks.** Total score earns a military rank, from Recruit up to Marshal, with a promotion
 banner when you reach the next one. When the game ends, a score that makes the top 10 lets you enter your
-name. The table, with the date of each score, is saved to `highscores.txt` next to `FirebaseThunder.exe`.
+name. The table, with the date of each score, is saved to `highscores.txt` in your own folder,
+`%APPDATA%\Firebase Thunder`, so it stays even if you uninstall the game.
 
 | Score | Rank | Score | Rank |
 | --- | --- | --- | --- |
@@ -78,10 +82,9 @@ name. The table, with the date of each score, is saved to `highscores.txt` next 
 `settings.txt` controls speeds, point values, upgrade thresholds, soldier and bomber behavior, armor, and
 more. Each line has a comment explaining it. Out-of-range values are corrected on startup.
 
-## Sound board
-
-`SoundBoard.exe`, also in the download, is a small window with one button for each sound in the game. A
-distance slider lets you hear the engines fade with distance from the gun.
+It sits next to `FirebaseThunder.exe`: in `%LOCALAPPDATA%\Programs\Firebase Thunder` if you used the
+installer, or in your own folder if you used the zip. Delete it (or any line in it) to use the built-in
+defaults. Installing a new version keeps your own `settings.txt`.
 
 ## License
 
