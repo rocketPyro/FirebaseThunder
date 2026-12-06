@@ -14,10 +14,10 @@ Get Firebase Thunder from the [latest release](https://github.com/rocketPyro/Fir
 
 Windows 10 or 11, in one of two ways:
 
-- **Installer (recommended):** download `FirebaseThunder-5.0-setup.exe`, run it, accept the license and
+- **Installer (recommended):** download `FirebaseThunder-5.0.1-setup.exe`, run it, accept the license and
   play. It installs just for you, with no administrator password, and adds Firebase Thunder to the Start
   menu. Uninstall it from **Settings > Apps**.
-- **Zip:** download `FirebaseThunder-5.0.zip`, unzip it into a folder of its own and run
+- **Zip:** download `FirebaseThunder-5.0.1.zip`, unzip it into a folder of its own and run
   `FirebaseThunder.exe`.
 
 The installer isn't signed yet, so Windows may show *"Windows protected your PC"* the first time you run it.
@@ -28,7 +28,7 @@ To go ahead, click **More info**, then **Run anyway**.
 Android 7.0 or later, on a 64-bit phone or tablet (practically every phone from the last six years). The app
 never asks you to approve any permissions. It isn't on Google Play yet, so you install the file yourself:
 
-1. On your phone, download `FirebaseThunder-5.0-android.apk` and open it.
+1. On your phone, download `FirebaseThunder-5.0.1-android.apk` and open it.
 2. If Android asks, allow your browser or file manager to **install unknown apps**.
 3. If **Play Protect** says it doesn't recognise the app, tap **More details**, then **Install anyway**.
 
