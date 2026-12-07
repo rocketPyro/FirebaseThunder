@@ -14,10 +14,10 @@ Get Firebase Thunder from the [latest release](https://github.com/rocketPyro/Fir
 
 Windows 10 or 11, in one of two ways:
 
-- **Installer (recommended):** download `FirebaseThunder-5.0.1-setup.exe`, run it, accept the license and
+- **Installer (recommended):** download `FirebaseThunder-5.1-setup.exe`, run it, accept the license and
   play. It installs just for you, with no administrator password, and adds Firebase Thunder to the Start
   menu. Uninstall it from **Settings > Apps**.
-- **Zip:** download `FirebaseThunder-5.0.1.zip`, unzip it into a folder of its own and run
+- **Zip:** download `FirebaseThunder-5.1.zip`, unzip it into a folder of its own and run
   `FirebaseThunder.exe`.
 
 The installer isn't signed yet, so Windows may show *"Windows protected your PC"* the first time you run it.
@@ -28,7 +28,7 @@ To go ahead, click **More info**, then **Run anyway**.
 Android 7.0 or later, on a 64-bit phone or tablet (practically every phone from the last six years). The app
 never asks you to approve any permissions. It isn't on Google Play yet, so you install the file yourself:
 
-1. On your phone, download `FirebaseThunder-5.0.1-android.apk` and open it.
+1. On your phone, download `FirebaseThunder-5.1-android.apk` and open it.
 2. If Android asks, allow your browser or file manager to **install unknown apps**.
 3. If **Play Protect** says it doesn't recognise the app, tap **More details**, then **Install anyway**.
 
@@ -66,10 +66,11 @@ size. On Windows the window can be resized; it looks best at 1920x1080.
 ## How it plays
 
 **The helicopters.** Huey helicopters cross the sky at different heights and speeds. You hear them coming
-before they fly into view. Shoot them down. They drop paratroopers: hit a parachute and the soldier falls
-to his death, or hit the soldier himself and he bursts into a pink mist. Wrecks that fall onto other
-helicopters or parachutes bring those down too (chain kills). Quick kills in a row build a **combo** that
-multiplies your points, up to x4.
+before they fly into view. Shoot them down. They drop paratroopers, two or three from each helicopter,
+one after another as it crosses: shoot it down first and the men still aboard go down with it. Hit a
+parachute and the soldier falls to his death, or hit the soldier himself and he bursts into a pink mist.
+Wrecks that fall onto other helicopters or parachutes bring those down too (chain kills). Quick kills in
+a row build a **combo** that multiplies your points, up to x4.
 
 **The soldiers.** If enough paratroopers land (7 with the default settings), they form a human pyramid
 beside the cannon, one climbs up and plants dynamite, and the cannon is lost. Keep the landing count down.
@@ -92,9 +93,12 @@ Get them first, and shoot their rockets down too. From level 9 comes **the Baron
 helicopter who weaves, fires and keeps coming back.
 
 **Bomber raids.** A scout bomber flies over at level 6. After level 12 the helicopters leave and armored
-bombers fly in at the top of the screen and drop aimed bombs. Bombers and bombs can be shot down, but they
-take several hits. Every third raid ends with **the Flying Fortress**, a giant boss bomber with a health bar.
-Bombs landing on the ground also blow apart any soldier standing nearby.
+B-29 bombers fly in at the top of the screen and drop aimed bombs. Bombers and bombs can be shot down, but
+they take several hits. A bomber shot down comes apart: its tail tears off, it plunges nose first shedding
+pieces, and it crashes near where it was hit with a blast that kills soldiers nearby, then burns. Every
+third raid ends with **the Superfortress**, a giant boss bomber with a health bar. Bombs landing on the
+ground also blow apart any soldier standing nearby. Small targets pay best: a falling bomb is worth 250
+points, a rocket 200 and a paratrooper 150, against 100 for a helicopter.
 
 **Armor and the repair crew.** A direct bomb hit costs the gun 2 armor, a hit on the pedestal or a rocket
 costs 1. At 0 it blows up. While the gun is damaged, women from the camp come out to repair it as you fire:
@@ -104,8 +108,7 @@ them, so shoot down bombs aimed near the gun even when they would miss it.
 **Life in the camp.** Lookouts in the watch towers call out incoming bombers and gunships, and a red marker
 at the edge of the screen shows where they'll appear. In quiet moments the women play volleyball, sunbathe,
 dance to the music and have water-pistol fights. They cheer your big shots, duck from falling bombs, throw a
-bucket of water over a hot gun, and carry fallen crates to it. After each raid you survive there's a
-**USO show**, with a bonus for the armor you kept.
+bucket of water over a hot gun, and carry fallen crates to it.
 
 **Scenes and twists.** The game starts in the jungle. After each raid it moves on to another scene: the
 river, the mountains (where low clouds can hide the helicopters), the beach, the monsoon (rain and
@@ -113,25 +116,42 @@ lightning) or the burning village. Each new wave also brings a twist: a **night 
 light of your searchlight and the lookouts' flares, a **helicopter rush**, or a **gunship wing**. Some days
 even have a solar eclipse.
 
-**Scores and ranks.** Total score earns a military rank, from Recruit up to Marshal. When the game ends,
-the GAME OVER screen shows how it went (accuracy, best combo, what you shot down), and a score that makes
-the top 10 goes straight into the table. On Windows the table is saved to `highscores.txt` in your own
-folder, `%APPDATA%\Firebase Thunder`, so it stays even if you uninstall the game. On Android it is kept in
-the app's own storage, and uninstalling the app deletes it.
+**Scores and ranks.** Total score earns a US Army rank, from Recruit up to General of the Army, with its
+insignia shown beside it: chevrons, bars, oak leaves, the colonel's eagle and the generals' stars. When
+the game ends, the GAME OVER screen shows how it went (accuracy, best combo, what you shot down), and a
+score that makes the top 10 goes straight into the table. On Windows the table is saved to
+`highscores.txt` in your own folder, `%APPDATA%\Firebase Thunder`, so it stays even if you uninstall the
+game. On Android it is kept in the app's own storage, and uninstalling the app deletes it.
 
-| Score | Rank | Score | Rank |
-| --- | --- | --- | --- |
-| 0 | Recruit | 9,000 | Captain |
-| 500 | Private | 14,000 | Major |
-| 1,500 | Corporal | 21,000 | Colonel |
-| 3,000 | Sergeant | 30,000 | General |
-| 5,500 | Lieutenant | 45,000 | Marshal |
+| Score | Rank | Insignia |
+| --- | --- | --- |
+| 0 | Recruit | none |
+| 1,000 | Private | 1 chevron |
+| 3,000 | Private First Class | 1 chevron, 1 rocker |
+| 6,000 | Corporal | 2 chevrons |
+| 10,000 | Sergeant | 3 chevrons |
+| 15,000 | Staff Sergeant | 3 chevrons, 1 rocker |
+| 21,000 | Sergeant First Class | 3 chevrons, 2 rockers |
+| 28,000 | Master Sergeant | 3 chevrons, 3 rockers |
+| 36,000 | Sergeant Major | 3 chevrons, 3 rockers, a star |
+| 45,000 | Second Lieutenant | gold bar |
+| 54,000 | First Lieutenant | silver bar |
+| 64,000 | Captain | 2 silver bars |
+| 75,000 | Major | gold oak leaf |
+| 87,000 | Lieutenant Colonel | silver oak leaf |
+| 100,000 | Colonel | silver eagle |
+| 120,000 | Brigadier General | ★ |
+| 140,000 | Major General | ★★ |
+| 165,000 | Lieutenant General | ★★★ |
+| 200,000 | General | ★★★★ |
+| 300,000 | General of the Army | ★★★★★ |
 
 ## Tuning
 
 `settings.txt` controls speeds, point values, upgrade thresholds, the enemies, the repair crew, the
 gun's rate of fire and heat, music volume, and more, including a `Difficulty` setting (0 easy, 1 normal,
-2 hard). Each line has a comment explaining it. Out-of-range values are corrected on startup.
+2 hard), and on Windows `WindowsSpeed`, the game's pace (40 steps a second; 60 is as fast as on phones).
+Each line has a comment explaining it. Out-of-range values are corrected on startup.
 
 It sits next to `FirebaseThunder.exe`: in `%LOCALAPPDATA%\Programs\Firebase Thunder` if you used the
 installer, or in your own folder if you used the zip. Delete it (or any line in it) to use the built-in
