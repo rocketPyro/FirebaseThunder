@@ -14,10 +14,10 @@ Get Firebase Thunder from the [latest release](https://github.com/rocketPyro/Fir
 
 Windows 10 or 11, in one of two ways:
 
-- **Installer (recommended):** download `FirebaseThunder-5.1-setup.exe`, run it, accept the license and
+- **Installer (recommended):** download `FirebaseThunder-5.2-setup.exe`, run it, accept the license and
   play. It installs just for you, with no administrator password, and adds Firebase Thunder to the Start
   menu. Uninstall it from **Settings > Apps**.
-- **Zip:** download `FirebaseThunder-5.1.zip`, unzip it into a folder of its own and run
+- **Zip:** download `FirebaseThunder-5.2.zip`, unzip it into a folder of its own and run
   `FirebaseThunder.exe`.
 
 The installer isn't signed yet, so Windows may show *"Windows protected your PC"* the first time you run it.
@@ -28,7 +28,7 @@ To go ahead, click **More info**, then **Run anyway**.
 Android 7.0 or later, on a 64-bit phone or tablet (practically every phone from the last six years). The app
 never asks you to approve any permissions. It isn't on Google Play yet, so you install the file yourself:
 
-1. On your phone, download `FirebaseThunder-5.1-android.apk` and open it.
+1. On your phone, download `FirebaseThunder-5.2-android.apk` and open it.
 2. If Android asks, allow your browser or file manager to **install unknown apps**.
 3. If **Play Protect** says it doesn't recognise the app, tap **More details**, then **Install anyway**.
 
@@ -70,23 +70,23 @@ before they fly into view. Shoot them down. They drop paratroopers, two or three
 one after another as it crosses: shoot it down first and the men still aboard go down with it. Hit a
 parachute and the soldier falls to his death, or hit the soldier himself and he bursts into a pink mist.
 Wrecks that fall onto other helicopters or parachutes bring those down too (chain kills). Quick kills in
-a row build a **combo** that multiplies your points, up to x4.
+a row build a **combo** that multiplies your points, up to x3.
 
 **The soldiers.** If enough paratroopers land (7 with the default settings), they form a human pyramid
 beside the cannon, one climbs up and plants dynamite, and the cannon is lost. Keep the landing count down.
 
-**Firepower.** Points upgrade the shells, and each upgrade also fires faster:
+**Firepower.** Points upgrade the shells (heavy at 2,500 points into each wave, explosive at 8,000), and each
+upgrade also fires faster:
 
 | Weapon | Effect | What it does to a helicopter |
 | --- | --- | --- |
 | Standard | Basic shell | Tips it over and it falls |
 | Heavy | Bigger shell | Snaps the tail boom off |
-| Explosive | Blast on impact | Also shatters the canopy |
-| Mega | Huge blast | Also tears the rotor away and rips the hull open |
+| Explosive | Blast on impact | A direct hit tears the rotor away and rips the hull open; those caught in the blast lose their canopy |
 
 Holding fire heats the barrel: a gauge on the pedestal shows the heat, and if it overheats the gun won't
 fire until it cools. Now and then a helicopter you shoot down drops a **supply crate** on a parachute.
-Shoot it for **R** (rapid fire), **+** (a repair kit) or **M** (mega shells).
+Shoot it for **R** (rapid fire) or **+** (a repair kit).
 
 **Gunships and the Baron.** From level 4, dark armored gunships stop to hover and fire rockets at your gun.
 Get them first, and shoot their rockets down too. From level 9 comes **the Baron**, an enemy ace in a red
@@ -94,15 +94,19 @@ helicopter who weaves, fires and keeps coming back.
 
 **Bomber raids.** A scout bomber flies over at level 6. After level 12 the helicopters leave and armored
 B-29 bombers fly in at the top of the screen and drop aimed bombs. Bombers and bombs can be shot down, but
-they take several hits. A bomber shot down comes apart: its tail tears off, it plunges nose first shedding
+they take several hits. Each run a bomber picks how its bombs come down, so no two runs look alike: an
+unevenly spaced stick, a tight cluster, a scatter of bombs falling at odd moments and slants, or a bracket
+of two quick salvos landing either side of the gun. A bomber shot down comes apart: its tail tears off, it plunges nose first shedding
 pieces, and it crashes near where it was hit with a blast that kills soldiers nearby, then burns. Every
 third raid ends with **the Superfortress**, a giant boss bomber with a health bar. Bombs landing on the
-ground also blow apart any soldier standing nearby. Small targets pay best: a falling bomb is worth 250
-points, a rocket 200 and a paratrooper 150, against 100 for a helicopter.
+ground also blow apart any soldier standing nearby. A helicopter or a falling bomb is worth 100 points, a
+paratrooper 75, a rocket 200, a gunship 300 and a bomber 400.
 
 **Armor and the repair crew.** A direct bomb hit costs the gun 2 armor, a hit on the pedestal or a rocket
 costs 1. At 0 it blows up. While the gun is damaged, women from the camp come out to repair it as you fire:
-two climb ladders and weld the gun, two bolt patches onto the pedestal. A bomb landing near them scatters
+two climb ladders and weld the gun, two bolt patches onto the pedestal. Once the gun is whole they keep
+going and bolt on **steel plating**: up to 4 points of extra armor, and while it holds, every hit does a
+point less damage (but always at least 1). A bomb landing near them scatters
 them, so shoot down bombs aimed near the gun even when they would miss it.
 
 **Life in the camp.** Lookouts in the watch towers call out incoming bombers and gunships, and a red marker
@@ -112,13 +116,13 @@ bucket of water over a hot gun, and carry fallen crates to it.
 
 **Scenes and twists.** The game starts in the jungle. After each raid it moves on to another scene: the
 river, the mountains (where low clouds can hide the helicopters), the beach, the monsoon (rain and
-lightning) or the burning village. Each new wave also brings a twist: a **night attack** fought by the
-light of your searchlight and the lookouts' flares, a **helicopter rush**, or a **gunship wing**. Some days
-even have a solar eclipse.
+lightning) or the burning village. After the first cycle each new wave also brings a twist, in turn: a
+**helicopter rush** or a **gunship wing**.
 
 **Scores and ranks.** Total score earns a US Army rank, from Recruit up to General of the Army, with its
 insignia shown beside it: chevrons, bars, oak leaves, the colonel's eagle and the generals' stars. When
-the game ends, the GAME OVER screen shows how it went (accuracy, best combo, what you shot down), and a
+the game ends, the GAME OVER screen shows how it went (accuracy, best combo, what you shot down, the points
+earned in each wave), and a
 score that makes the top 10 goes straight into the table. On Windows the table is saved to
 `highscores.txt` in your own folder, `%APPDATA%\Firebase Thunder`, so it stays even if you uninstall the
 game. On Android it is kept in the app's own storage, and uninstalling the app deletes it.
@@ -155,9 +159,8 @@ Each line has a comment explaining it. Out-of-range values are corrected on star
 
 It sits next to `FirebaseThunder.exe`: in `%LOCALAPPDATA%\Programs\Firebase Thunder` if you used the
 installer, or in your own folder if you used the zip. Delete it (or any line in it) to use the built-in
-defaults. Installing a new version keeps your own `settings.txt`. **Upgrading from 3.0 or earlier?** Your
-old file still says `AngleStep = 12`, the old big aiming step; delete that line (or the whole file) for the
-new fine aiming.
+defaults. Installing a new version replaces `settings.txt` with the new one, so balance changes take
+effect, and keeps your old file as `settings-backup.txt`; copy back any lines you changed.
 
 On Android the game uses the standard settings; the file is kept inside the app, where it can't be edited.
 
